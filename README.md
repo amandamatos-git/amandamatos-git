@@ -38,7 +38,7 @@ A fictional perfume store website developed as an academic project using **HTML5
 
 The project features a responsive layout, navigation menu, product cards, images, buttons, and a customized visual identity.
 
-🔗 **[View Project](YOUR_ROSA_FLOR_REPOSITORY_LINK)**
+🔗 **[View Project]([YOUR_ROSA_FLOR_REPOSITORY_LINK](https://amandamatos-git.github.io/rosa-flor/))**
 
 ## 📚 Currently Studying
 
