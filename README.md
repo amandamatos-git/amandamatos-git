@@ -6,8 +6,6 @@ I'm a programming student currently developing my skills in software and web dev
 
 I also have professional experience in administrative roles, which has helped me develop strong skills in organization, communication, attention to detail, and problem-solving.
 
----
-
 ## 💻 Technologies & Tools
 
 ### Currently Learning
@@ -32,8 +30,6 @@ I also have professional experience in administrative roles, which has helped me
   <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
 </p>
 
----
-
 ## 🚀 Featured Project
 
 ### 🌸 Rosa Flor — Perfume Store
@@ -44,15 +40,11 @@ The project features a responsive layout, navigation menu, product cards, images
 
 🔗 **[View Project](YOUR_ROSA_FLOR_REPOSITORY_LINK)**
 
----
-
 ## 📚 Currently Studying
 
 I'm continuously improving my knowledge in programming, web development, databases, and software development.
 
 I'm particularly focused on **programming logic, Object-Oriented Programming, Java, Python, JavaScript, and MySQL**.
-
----
 
 ## 🎯 Goals
 
@@ -60,27 +52,22 @@ My goal is to continue developing my programming skills, build practical project
 
 I'm looking for opportunities where I can **learn, contribute, grow, and apply my knowledge to real-world projects**.
 
----
-
 ## 📈 My Journey
 
 I'm building my career in technology step by step through **study, practice, and hands-on projects**.
 
 > **Learn. Practice. Create. Grow. 🚀**
 
----
-
-## ## 📫 Connect With Me
+## 📫 Connect With Me
 
 <p align="left">
   <a href="https://br.linkedin.com/in/amanda-matos-061343430">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="YOUR_GITHUB_LINK">
+  <a href="https://github.com/amandamatos-git">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
----
 
 ⭐ **Thanks for visiting my profile!**
