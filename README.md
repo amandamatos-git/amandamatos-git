@@ -1,16 +1,10 @@
 <!-- HEADER -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=220&section=header&text=Amanda%20Matos&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Programming%20Student%20%7C%20Web%20Development&descAlignY=58&descSize=18" width="100%"/>
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=290&section=header&text=Amanda%20Matos&fontSize=60&fontColor=FFFFFF&fontAlignY=35&desc=Programming%20Student%20%7C%20Web%20Development&descAlignY=58&descSize=18" width="100%"/>
 
-<h2 align="center">Hi, I'm Amanda!</h2>
-
-<p align="center">
-  <strong>Programming Student</strong> &nbsp;•&nbsp;
-  <strong>Web Development</strong> &nbsp;•&nbsp;
-  <strong>Administrative Experience</strong>
-</p>
+  <h2>Hi, I'm Amanda!</h2>
+</div>
 
 <p align="center">
   I'm a programming student currently developing my skills in software and web development.
