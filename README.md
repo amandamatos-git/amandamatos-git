@@ -38,7 +38,7 @@ A fictional perfume store website developed as an academic project using **HTML5
 
 The project features a responsive layout, navigation menu, product cards, images, buttons, and a customized visual identity.
 
-🔗 **[View Project]((https://amandamatos-git.github.io/rosa-flor/))**
+🔗 **[View Project](https://amandamatos-git.github.io/rosa-flor/)**
 
 ## 📚 Currently Studying
 
@@ -68,6 +68,5 @@ I'm building my career in technology step by step through **study, practice, and
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
-
 
 ⭐ **Thanks for visiting my profile!**
