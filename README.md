@@ -22,9 +22,8 @@
   strong skills in organization, communication, attention to detail, and problem-solving.
 </p>
 
----
 
-## 💻 Technologies
+## Technologies
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-8B5CF6?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
@@ -36,9 +35,8 @@
   <img src="https://img.shields.io/badge/Bootstrap-7E22CE?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
 </p>
 
----
 
-## 🛠️ Development Tools
+## Development Tools
 
 <p align="center">
   <img src="https://img.shields.io/badge/Git-8B5CF6?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
@@ -48,39 +46,8 @@
   <img src="https://img.shields.io/badge/Excel-7E22CE?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
 </p>
 
----
 
-## 🚀 Featured Project
-
-### 🌸 Rosa Flor — Perfume Store
-
-A fictional perfume store website developed as an academic project using **HTML5, CSS3, and Bootstrap**.
-
-The project features a responsive layout, navigation menu, product cards, product images, interactive buttons, and a customized visual identity.
-
-<p align="center">
-  <a href="https://amandamatos-git.github.io/rosa-flor/">
-    <img src="https://img.shields.io/badge/🌸%20Visit%20Rosa%20Flor-8B5CF6?style=for-the-badge&labelColor=7C3AED" alt="Visit Rosa Flor"/>
-  </a>
-</p>
-
-### Rosa Flor — Features
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Responsive%20Design-8B5CF6?style=for-the-badge" alt="Responsive Design"/>
-  <img src="https://img.shields.io/badge/Navigation%20Menu-A855F7?style=for-the-badge" alt="Navigation Menu"/>
-  <img src="https://img.shields.io/badge/Product%20Cards-7C3AED?style=for-the-badge" alt="Product Cards"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Product%20Images-9333EA?style=for-the-badge" alt="Product Images"/>
-  <img src="https://img.shields.io/badge/Interactive%20Buttons-8B5CF6?style=for-the-badge" alt="Interactive Buttons"/>
-  <img src="https://img.shields.io/badge/Custom%20Visual%20Identity-A855F7?style=for-the-badge" alt="Custom Visual Identity"/>
-</p>
-
----
-
-## 📚 Currently Learning
+## Currently Learning
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-8B5CF6?style=for-the-badge" alt="Java"/>
@@ -101,31 +68,19 @@ The project features a responsive layout, navigation menu, product cards, produc
   practical exercises, and personal projects.
 </p>
 
----
 
-## 🎯 Goals
+## Goals
 
 My goal is to continue developing my programming skills, build practical projects, and gain professional experience in the technology field.
 
 I'm looking for opportunities where I can **learn, contribute, grow, and apply my knowledge to real-world projects**.
 
----
 
-## 📈 My Journey
+## My Journey
 
 I'm building my career in technology step by step through **study, practice, and hands-on projects**.
 
-> **Learn. Practice. Create. Grow. 💜**
-
----
-
-## 🔗 Links
-
 <p align="center">
-
-  <a href="https://amandamatos-git.github.io/rosa-flor/">
-    <img src="https://img.shields.io/badge/🌸%20Rosa%20Flor-C084FC?style=flat-square&labelColor=7C3AED" alt="Rosa Flor"/>
-  </a>
 
   <a href="https://www.linkedin.com/in/amanda-matos-061343430/">
     <img src="https://img.shields.io/badge/LinkedIn-A78BFA?style=flat-square&labelColor=8B5CF6&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -136,8 +91,6 @@ I'm building my career in technology step by step through **study, practice, and
   </a>
 
 </p>
-
----
 
 <p align="center">
   <strong>Thanks for visiting my profile!</strong>
