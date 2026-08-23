@@ -47,9 +47,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-8B5CF6?style=for-the-badge" alt="Java"/>
-  <img src="https://img.shields.io/badge/Python-9333EA?style=for-the-badge" alt="Python"/>
+  <img src="https://img.shields.io/badge/Html-9333EA?style=for-the-badge" alt="Html"/>
   <img src="https://img.shields.io/badge/JavaScript-A855F7?style=for-the-badge" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/MySQL-7C3AED?style=for-the-badge" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/CSS-7C3AED?style=for-the-badge" alt="CSS"/>
 </p>
 
 <p align="center">
